@@ -1,6 +1,7 @@
 HTML Basics
 
 Types of tags:
+```
 
 * All HTML docs start with declaration tag <!DOCTYPE HTML>
 * <html> tag defines html doctype
@@ -18,3 +19,4 @@ Types of tags:
 * <th> element for column or heading 
 * <td> tag for each data element in the table
 * <a> tag for hyperlinking documents
+```

@@ -1,8 +1,8 @@
 HTML Basics
 
 Types of tags:
-```
 
+```
 * All HTML docs start with declaration tag <!DOCTYPE HTML>
 * <html> tag defines html doctype
 * <head> tag defines the metadata which is used by browsers and search engines
